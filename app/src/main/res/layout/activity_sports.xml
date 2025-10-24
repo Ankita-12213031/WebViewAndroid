@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".SportsActivity">
+
+    <GridLayout
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:columnCount="3"
+        android:rowCount="3"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHeight_percent="0.7"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintWidth_percent="0.7"
+        app:layout_constraintDimensionRatio="1:1">
+
+        <ImageView
+            android:id="@+id/icc_button"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:contentDescription="ICC"
+            android:scaleType="centerCrop"
+            android:padding="16dp"
+            android:src="@drawable/icc" />
+
+        <ImageView
+            android:id="@+id/cricbuzz_button"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:scaleType="centerCrop"
+            android:padding="16dp"
+            android:contentDescription="Cricbuzz"
+            android:src="@drawable/cricbuzz" />
+
+        <ImageView
+            android:id="@+id/fifa_button"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:scaleType="centerCrop"
+            android:padding="16dp"
+            android:contentDescription="FIFA"
+            android:src="@drawable/fifa" />
+
+        <ImageView
+            android:id="@+id/table_tennis_button"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:scaleType="centerCrop"
+            android:padding="16dp"
+            android:contentDescription="Table Tennis"
+            android:src="@drawable/tabletennis" />
+
+        <ImageView
+            android:id="@+id/badminton_button"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:scaleType="centerCrop"
+            android:padding="16dp"
+            android:contentDescription="Badminton"
+            android:src="@drawable/badminton" />
+
+        <ImageView
+            android:id="@+id/swimming_button"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:scaleType="centerCrop"
+            android:padding="16dp"
+            android:contentDescription="Swimming"
+            android:src="@drawable/swim" />
+
+        <ImageView
+            android:id="@+id/lawn_tennis_button"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:scaleType="centerCrop"
+            android:padding="16dp"
+            android:contentDescription="Lawn Tennis"
+            android:src="@drawable/lawntennis" />
+
+        <ImageView
+            android:id="@+id/basketball_button"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:scaleType="centerCrop"
+            android:padding="16dp"
+            android:contentDescription="Basketball"
+            android:src="@drawable/basketball" />
+
+        <ImageView
+            android:id="@+id/taekwondo_button"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:scaleType="centerCrop"
+            android:padding="16dp"
+            android:contentDescription="Taekwondo"
+            android:src="@drawable/taekwondo" />
+
+    </GridLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
